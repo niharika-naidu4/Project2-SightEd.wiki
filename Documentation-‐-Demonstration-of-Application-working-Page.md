@@ -1,6 +1,6 @@
 # Demonstration of Application Working
 
-##Niharika's Demonstration:
+## Niharika's Demonstration:
 
 ### 1. User signs in with Google  
 ![Sign In](https://github.com/user-attachments/assets/5efeb6f2-3476-43ef-b2f7-9838ef29ffe3)
@@ -22,7 +22,7 @@
 ### 6. All data saved to Firestore  
 ![Firestore Data Saved](https://github.com/user-attachments/assets/d49cbe62-d6ad-4a82-83eb-3aebab2d46b2)
 
-Aditya's Demonstration:
+## Aditya's Demonstration:
 ### 1. User signs in with Google  
 ![Sign In](https://github.com/user-attachments/assets/5efeb6f2-3476-43ef-b2f7-9838ef29ffe3)
 
