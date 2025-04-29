@@ -110,15 +110,6 @@ The application uses the **Google Vision API** to detect objects and landmarks, 
 
 ---
 
-# Demonstration for Each Team Member
-
-- Niharika Naidu Immadi: Uploaded photo, completed quiz
-- Venkata Sai Krishna Aditya Vatturi: Uploaded landmark, completed quiz
-- Nandini Vemuganti: Uploaded historical site, verified database
-- Akhil Aitha: Uploaded image, generated description
-
----
-
 # Google Database Usage
 
 ## Firestore Database Setup
