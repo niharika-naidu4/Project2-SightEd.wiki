@@ -8,7 +8,7 @@
 ## GitHub Issues and Progress Tracking
 
 **Screenshots of Issues Board Over Time:**  
-*(5 screenshots showing progress in GitHub Issues Board)*
+![Screenshot 2025-04-29 020151](https://github.com/user-attachments/assets/660874dd-c4f5-4ee3-b028-3ea12733fd57)
 
 ## Major Code Files
 
