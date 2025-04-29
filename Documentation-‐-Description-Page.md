@@ -9,3 +9,35 @@ It allows users to log in via Google, upload images from their Google Photos, re
 The application uses the **Google Vision API** to detect objects and landmarks, and the **Gemini API** to generate detailed descriptions and quizzes.
 
 ---
+
+## Key Features
+
+### Image Upload and Recognition
+- Users log in with their Google account and select images from Google Photos.
+- Images are analyzed using the **Google Vision API** to detect landmarks, objects, and labels.
+- Identified labels are processed by the **Gemini API** to create natural-language descriptions.
+
+### AI-Generated Description
+- Rich contextual descriptions generated for the detected objects.
+- Example: Uploading an image of the *Taj Mahal* provides historical and cultural information.
+
+### Auto-Generated Quiz
+- Dynamic quizzes are generated about the recognized object.
+- Sample questions include:
+  - "Where is the Taj Mahal located?"
+  - "Who built the Taj Mahal?"
+- Users immediately receive scores.
+
+### Save to Personal Collection
+- Each processed image, description, and quiz result is stored securely in the user's Firestore collection.
+
+---
+
+## Technology Stack
+
+- Frontend: React.js  
+- Backend: Firebase Authentication + Firestore  
+- Cloud Platform: Google App Engine (GAE)  
+- APIs Used: Google Vision API, Gemini API  
+
+---
