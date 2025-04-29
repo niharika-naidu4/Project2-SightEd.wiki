@@ -77,7 +77,7 @@ The application uses the **Google Vision API** to detect objects and landmarks, 
 | `UploadPage.jsx` | Upload and preview selected images from Google Photos. |
 | `QuizComponent.jsx` | Displays AI-generated quiz, handles scoring logic. |
 | `CollectionPage.jsx` | Displays user's saved images, descriptions, and scores from Firestore. |
-| `ResultPage.jsx` (if present) | Shows final quiz results and provides save options. |
+| `ResultPage.jsx` | Shows final quiz results and provides save options. |
 | `index.js` | Entry point for rendering the React app. |
 | `package.json` | Lists dependencies like React, Firebase, Axios, etc. |
 | `firebase.json` | Configures Firebase deployment rules (optional). |
