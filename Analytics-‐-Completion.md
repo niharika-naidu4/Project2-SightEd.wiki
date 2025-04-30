@@ -77,7 +77,7 @@ The SightEd project incorporates several key Google technologies, and results ar
 - **Google Gemini API** enriches the content by generating structured educational outputs like scene descriptions, scientific facts, and quizzes.
 - **Google Photos API** enables users to upload images directly from their Google account.
 
-### 🔍 Results Provided:
+### Results Provided:
 - Realtime event tracking is visible in GA4 dashboards
 - Vision API results are parsed and saved to Firestore
 - User-generated insights are returned instantly and displayed in the app
