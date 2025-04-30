@@ -65,21 +65,3 @@ SightEd incorporates multiple Google services for a seamless, data-driven experi
 All results from these services are processed, logged, and displayed within the app. The backend ensures events are logged to Google Analytics, while users receive AI-enriched content, all powered by Google's ecosystem of APIs.
 
 ---
-
-## Google Incorporated into the Project – Summary
-
-The SightEd project incorporates several key Google technologies, and results are clearly demonstrated:
-
-- **Google Analytics 4 (GA4)** is fully integrated:
-  - **Frontend:** Using Google Tag Manager and custom GA4 Event Tags
-  - **Backend:** Using Measurement Protocol and secure event logging
-- **Google Cloud Vision API** processes image uploads and returns detailed labels and landmarks.
-- **Google Gemini API** enriches the content by generating structured educational outputs like scene descriptions, scientific facts, and quizzes.
-- **Google Photos API** enables users to upload images directly from their Google account.
-
-### Results Provided:
-- Realtime event tracking is visible in GA4 dashboards
-- Vision API results are parsed and saved to Firestore
-- User-generated insights are returned instantly and displayed in the app
-
-This confirms that both the functionality and the analytics tracking across Google services are operational and successfully demonstrated in the application.
