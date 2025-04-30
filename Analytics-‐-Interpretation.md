@@ -27,9 +27,3 @@ Google Analytics 4 (GA4) data collected from SightEd provides valuable insights 
 - These insights support future improvements to the user interface, onboarding flow, and educational content delivery.
 
 ---
-
-### Summary
-
-- User behavior and system performance are fully observable through GA4 metrics.
-- Event-based analytics from both client and server confirm that the app is functioning as expected.
-- The observed patterns highlight that SightEd’s interactive and AI-driven features are effective and valuable to users.
