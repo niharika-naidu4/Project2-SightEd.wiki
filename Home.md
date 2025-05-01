@@ -11,7 +11,7 @@ Link : https://sighted-82cad.web.app
 
 ---
 
-## Group Members
+## Collaborators
 - Niharika Naidu Immadi  
 - Venkata Sai Krishna Aditya Vatturi  
 - Nandini Vemuganti  
